@@ -10509,7 +10509,7 @@ U+758D 疍	kPhonetic	1296*
 U+758E 疎	kPhonetic	309 779 1226
 U+758F 疏	kPhonetic	779 1226
 U+7590 疐	kPhonetic	1309
-U+7591 疑	kPhonetic	1538
+U+7591 疑	kPhonetic	1538 1538A*
 U+7594 疔	kPhonetic	1340
 U+7596 疖	kPhonetic	208 209
 U+7597 疗	kPhonetic	817*
