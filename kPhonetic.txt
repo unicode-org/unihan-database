@@ -23119,7 +23119,6 @@ U+27918 𧤘	kPhonetic	1183*
 U+2791E 𧤞	kPhonetic	1081*
 U+27920 𧤠	kPhonetic	631*
 U+27922 𧤢	kPhonetic	938*
-U+27922 𩀟	kPhonetic	938*
 U+27924 𧤤	kPhonetic	312*
 U+27928 𧤨	kPhonetic	4*
 U+2793D 𧤽	kPhonetic	422*
