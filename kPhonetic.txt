@@ -12995,7 +12995,7 @@ U+8201 舁	kPhonetic	1608
 U+8202 舂	kPhonetic	251A 323
 U+8203 舃	kPhonetic	1195
 U+8204 舄	kPhonetic	1195
-U+8205 舅	kPhonetic	593
+U+8205 舅	kPhonetic	593 940*
 U+8206 舆	kPhonetic	1616*
 U+8207 與	kPhonetic	1608 1616
 U+8208 興	kPhonetic	475 1407
