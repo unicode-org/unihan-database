@@ -15092,8 +15092,7 @@ U+8D1B 贛	kPhonetic	652A 691 692
 U+8D1C 贜	kPhonetic	258
 U+8D1D 贝	kPhonetic	1083
 U+8D1E 贞	kPhonetic	198*
-U+8D21 贡	kPhonetic	684*
-U+8D21 贡	kPhonetic	692*
+U+8D21 贡	kPhonetic	684* 692*
 U+8D22 财	kPhonetic	247*
 U+8D23 责	kPhonetic	16* 161*
 U+8D26 账	kPhonetic	123*
