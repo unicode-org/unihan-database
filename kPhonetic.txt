@@ -2949,6 +2949,7 @@ U+4E82 亂	kPhonetic	834
 U+4E83 亃	kPhonetic	852*
 U+4E85 亅	kPhonetic	666
 U+4E86 了	kPhonetic	817 818
+U+4E87 亇	kPhonetic	758*
 U+4E88 予	kPhonetic	1603
 U+4E89 争	kPhonetic	32
 U+4E8A 亊	kPhonetic	1182
