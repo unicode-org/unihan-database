@@ -9630,6 +9630,7 @@ U+7068 灨	kPhonetic	691
 U+7069 灩	kPhonetic	1571
 U+706A 灪	kPhonetic	1448*
 U+706B 火	kPhonetic	370
+U+706C 灬	kPhonetic	370*
 U+706D 灭	kPhonetic	907
 U+706F 灯	kPhonetic	1315 1340
 U+7070 灰	kPhonetic	370 394
