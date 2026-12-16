@@ -12559,6 +12559,7 @@ U+7F4F 罏	kPhonetic	820A
 U+7F50 罐	kPhonetic	761
 U+7F51 网	kPhonetic	925 926
 U+7F52 罒	kPhonetic	925
+U+7F53 罓	kPhonetic	925*
 U+7F54 罔	kPhonetic	922 926
 U+7F55 罕	kPhonetic	653
 U+7F57 罗	kPhonetic	828
