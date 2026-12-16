@@ -18906,6 +18906,7 @@ U+20525 𠔥	kPhonetic	615A*
 U+2052D 𠔭	kPhonetic	23*
 U+2052F 𠔯	kPhonetic	1095*
 U+20533 𠔳	kPhonetic	804
+U+2053F 𠔿	kPhonetic	925*
 U+20541 𠕁	kPhonetic	1103A
 U+20545 𠕅	kPhonetic	1570*
 U+20546 𠕆	kPhonetic	1517*
