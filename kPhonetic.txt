@@ -1799,6 +1799,7 @@ U+448D 䒍	kPhonetic	1081*
 U+448E 䒎	kPhonetic	924*
 U+448F 䒏	kPhonetic	68*
 U+4490 䒐	kPhonetic	934*
+U+4491 䒑	kPhonetic	228*
 U+4496 䒖	kPhonetic	1267*
 U+4497 䒗	kPhonetic	440*
 U+449A 䒚	kPhonetic	1220*
@@ -13397,7 +13398,7 @@ U+8345 荅	kPhonetic	509 1301 1302
 U+8346 荆	kPhonetic	1585
 U+8347 荇	kPhonetic	435
 U+8348 荈	kPhonetic	275
-U+8349 草	kPhonetic	223 228
+U+8349 草	kPhonetic	223
 U+834A 荊	kPhonetic	1585
 U+834B 荋	kPhonetic	1537*
 U+834C 荌	kPhonetic	995*
