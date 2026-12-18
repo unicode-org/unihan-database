@@ -8879,6 +8879,7 @@ U+6C34 水	kPhonetic	1253
 U+6C36 氶	kPhonetic	1210
 U+6C38 永	kPhonetic	1452
 U+6C39 氹	kPhonetic	1314
+U+6C3A 氺	kPhonetic	1253*
 U+6C3E 氾	kPhonetic	340 345
 U+6C3F 氿	kPhonetic	587
 U+6C40 汀	kPhonetic	1340
