@@ -3966,7 +3966,7 @@ U+5319 匙	kPhonetic	1183
 U+531C 匜	kPhonetic	1471
 U+531D 匝	kPhonetic	37
 U+531F 匟	kPhonetic	660
-U+5320 匠	kPhonetic	117
+U+5320 匠	kPhonetic	117 571*
 U+5321 匡	kPhonetic	505 1456
 U+5323 匣	kPhonetic	551
 U+5325 匥	kPhonetic	1049*
@@ -4278,7 +4278,7 @@ U+549C 咜	kPhonetic	1368*
 U+549D 咝	kPhonetic	1170B*
 U+549E 咞	kPhonetic	617*
 U+549F 咟	kPhonetic	1002*
-U+54A0 咠	kPhonetic	70
+U+54A0 咠	kPhonetic	70 1546*
 U+54A1 咡	kPhonetic	1546
 U+54A2 咢	kPhonetic	973
 U+54A3 咣	kPhonetic	749*
@@ -6668,7 +6668,7 @@ U+60DE 惞	kPhonetic	1481*
 U+60DF 惟	kPhonetic	285
 U+60E0 惠	kPhonetic	1437
 U+60E1 惡	kPhonetic	2
-U+60E2 惢	kPhonetic	1640A*
+U+60E2 惢	kPhonetic	1118* 1640A*
 U+60E5 惥	kPhonetic	1609*
 U+60E6 惦	kPhonetic	1330
 U+60E7 惧	kPhonetic	674 677
