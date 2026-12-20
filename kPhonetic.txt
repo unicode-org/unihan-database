@@ -6164,7 +6164,7 @@ U+5E79 幹	kPhonetic	654
 U+5E7A 幺	kPhonetic	1595
 U+5E7B 幻	kPhonetic	1420
 U+5E7C 幼	kPhonetic	1507 1595
-U+5E7D 幽	kPhonetic	1595
+U+5E7D 幽	kPhonetic	1103* 1595
 U+5E7E 幾	kPhonetic	598
 U+5E7F 广	kPhonetic	750 1458
 U+5E80 庀	kPhonetic	1033
