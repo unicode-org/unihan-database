@@ -11830,7 +11830,7 @@ U+7B47 筇	kPhonetic	694
 U+7B48 筈	kPhonetic	736
 U+7B49 等	kPhonetic	149
 U+7B4A 筊	kPhonetic	553
-U+7B4B 筋	kPhonetic	572
+U+7B4B 筋	kPhonetic	572 801A*
 U+7B4C 筌	kPhonetic	282
 U+7B4D 筍	kPhonetic	318 1266
 U+7B4E 筎	kPhonetic	1606*
@@ -12859,7 +12859,7 @@ U+8086 肆	kPhonetic	123 1156A 1372A
 U+8087 肇	kPhonetic	563 1222
 U+8089 肉	kPhonetic	1648
 U+808A 肊	kPhonetic	1634
-U+808B 肋	kPhonetic	801
+U+808B 肋	kPhonetic	801 801A*
 U+808C 肌	kPhonetic	596
 U+808E 肎	kPhonetic	434
 U+808F 肏	kPhonetic	1498* 1648*
@@ -13443,6 +13443,7 @@ U+8351 荑	kPhonetic	1542
 U+8352 荒	kPhonetic	375
 U+8353 荓	kPhonetic	1055
 U+8354 荔	kPhonetic	478 801
+U+8355 荕	kPhonetic	801A*
 U+8356 荖	kPhonetic	824*
 U+8357 荗	kPhonetic	262*
 U+835A 荚	kPhonetic	550*
@@ -20765,6 +20766,7 @@ U+23316 𣌖	kPhonetic	942*
 U+2331C 𣌜	kPhonetic	1206*
 U+23324 𣌤	kPhonetic	1220*
 U+23327 𣌧	kPhonetic	19*
+U+23330 𣌰	kPhonetic	801A*
 U+23334 𣌴	kPhonetic	683*
 U+2333E 𣌾	kPhonetic	1403*
 U+23342 𣍂	kPhonetic	683*
@@ -21723,6 +21725,7 @@ U+24BCC 𤯌	kPhonetic	650*
 U+24BDE 𤯞	kPhonetic	1295*
 U+24BE1 𤯡	kPhonetic	161* 1130*
 U+24BE5 𤯥	kPhonetic	1130*
+U+24BF8 𤯸	kPhonetic	572*
 U+24BFB 𤯻	kPhonetic	935*
 U+24C01 𤰁	kPhonetic	672*
 U+24C05 𤰅	kPhonetic	1662*
@@ -23057,6 +23060,7 @@ U+267DC 𦟜	kPhonetic	16*
 U+267DE 𦟞	kPhonetic	639*
 U+267E1 𦟡	kPhonetic	599B*
 U+267E4 𦟤	kPhonetic	1139*
+U+267ED 𦟭	kPhonetic	801A*
 U+267EE 𦟮	kPhonetic	924*
 U+267F3 𦟳	kPhonetic	51*
 U+267FC 𦟼	kPhonetic	1012*
@@ -25689,6 +25693,7 @@ U+29D98 𩶘	kPhonetic	767
 U+29DA4 𩶤	kPhonetic	1199*
 U+29DAC 𩶬	kPhonetic	149*
 U+29DAF 𩶯	kPhonetic	1606*
+U+29DB5 𩶵	kPhonetic	801A*
 U+29DB9 𩶹	kPhonetic	1366*
 U+29DCF 𩷏	kPhonetic	623*
 U+29DE4 𩷤	kPhonetic	1061*
@@ -29323,6 +29328,7 @@ U+31472 𱑲	kPhonetic	97*
 U+31477 𱑷	kPhonetic	1610*
 U+31478 𱑸	kPhonetic	1167*
 U+3148F 𱒏	kPhonetic	676*
+U+314A0 𱒠	kPhonetic	801A*
 U+314B1 𱒱	kPhonetic	1610*
 U+3154A 𱕊	kPhonetic	469*
 U+3156E 𱕮	kPhonetic	1006*
