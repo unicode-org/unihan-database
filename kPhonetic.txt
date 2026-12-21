@@ -4037,7 +4037,7 @@ U+5364 卤	kPhonetic	822
 U+5365 卥	kPhonetic	118
 U+5366 卦	kPhonetic	699 710
 U+5367 卧	kPhonetic	968
-U+5369 卩	kPhonetic	208
+U+5369 卩	kPhonetic	208 1081
 U+536B 卫	kPhonetic	208 1433
 U+536C 卬	kPhonetic	684 974
 U+536D 卭	kPhonetic	684 974
@@ -28579,7 +28579,7 @@ U+30168 𰅨	kPhonetic	21*
 U+3016E 𰅮	kPhonetic	938*
 U+30172 𰅲	kPhonetic	1115*
 U+30178 𰅸	kPhonetic	123*
-U+3018A 𰆊	kPhonetic	1081
+U+3018A 𰆊	kPhonetic	208*
 U+3018D 𰆍	kPhonetic	950*
 U+30192 𰆒	kPhonetic	88*
 U+30195 𰆕	kPhonetic	1554*
