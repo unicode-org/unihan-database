@@ -14992,7 +14992,7 @@ U+8BB8 许	kPhonetic	950*
 U+8BBA 论	kPhonetic	851*
 U+8BBB 讻	kPhonetic	523*
 U+8BBF 访	kPhonetic	373*
-U+8BC0 诀	kPhonetic	165
+U+8BC0 诀	kPhonetic	667*
 U+8BC1 证	kPhonetic	201* 1315*
 U+8BC4 评	kPhonetic	1058*
 U+8BC5 诅	kPhonetic	97*
