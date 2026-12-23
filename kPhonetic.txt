@@ -1850,6 +1850,7 @@ U+44CC 䓌	kPhonetic	143*
 U+44CD 䓍	kPhonetic	502*
 U+44D2 䓒	kPhonetic	1034
 U+44D3 䓓	kPhonetic	1149*
+U+44D5 䓕	kPhonetic	1632*
 U+44DB 䓛	kPhonetic	1449*
 U+44DD 䓝	kPhonetic	868*
 U+44DF 䓟	kPhonetic	80*
