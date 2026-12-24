@@ -15614,7 +15614,7 @@ U+8EC1 軁	kPhonetic	780*
 U+8EC6 軆	kPhonetic	771*
 U+8EC7 軇	kPhonetic	1149*
 U+8ECA 車	kPhonetic	96 670
-U+8ECB 軋	kPhonetic	44 552A 654 1634
+U+8ECB 軋	kPhonetic	44 552A 654
 U+8ECC 軌	kPhonetic	587 713
 U+8ECD 軍	kPhonetic	723
 U+8ECF 軏	kPhonetic	963
@@ -19386,7 +19386,7 @@ U+20D38 𠴸	kPhonetic	1075*
 U+20D55 𠵕	kPhonetic	850*
 U+20D5B 𠵛	kPhonetic	973B*
 U+20D5C 𠵜	kPhonetic	926*
-U+20D63 𠵣	kPhonetic	552A*
+U+20D63 𠵣	kPhonetic	44*
 U+20D66 𠵦	kPhonetic	947
 U+20D7B 𠵻	kPhonetic	321*
 U+20D7C 𠵼	kPhonetic	868*
@@ -19903,7 +19903,7 @@ U+21E09 𡸉	kPhonetic	790*
 U+21E0E 𡸎	kPhonetic	165*
 U+21E0F 𡸏	kPhonetic	1436*
 U+21E11 𡸑	kPhonetic	1559*
-U+21E17 𡸗	kPhonetic	552A*
+U+21E17 𡸗	kPhonetic	44*
 U+21E1C 𡸜	kPhonetic	171*
 U+21E1E 𡸞	kPhonetic	421*
 U+21E1F 𡸟	kPhonetic	125*
@@ -19911,6 +19911,7 @@ U+21E25 𡸥	kPhonetic	1622A*
 U+21E27 𡸧	kPhonetic	878*
 U+21E29 𡸩	kPhonetic	665*
 U+21E2F 𡸯	kPhonetic	245*
+U+21E32 𡸲	kPhonetic	44*
 U+21E37 𡸷	kPhonetic	604*
 U+21E3A 𡸺	kPhonetic	203*
 U+21E3D 𡸽	kPhonetic	171*
@@ -20543,7 +20544,7 @@ U+22B4F 𢭏	kPhonetic	1149*
 U+22B5B 𢭛	kPhonetic	1295*
 U+22B5F 𢭟	kPhonetic	233*
 U+22B6A 𢭪	kPhonetic	430*
-U+22B8A 𢮊	kPhonetic	552A*
+U+22B8A 𢮊	kPhonetic	44*
 U+22B8F 𢮏	kPhonetic	1028*
 U+22B90 𢮐	kPhonetic	1167*
 U+22B95 𢮕	kPhonetic	1590A*
@@ -27393,6 +27394,7 @@ U+2C488 𬒈	kPhonetic	494*
 U+2C48B 𬒋	kPhonetic	1366*
 U+2C48D 𬒍	kPhonetic	1628*
 U+2C490 𬒐	kPhonetic	927*
+U+2C492 𬒒	kPhonetic	44*
 U+2C493 𬒓	kPhonetic	828*
 U+2C49A 𬒚	kPhonetic	723*
 U+2C4B1 𬒱	kPhonetic	551*
