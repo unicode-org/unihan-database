@@ -15629,7 +15629,7 @@ U+8EC1 軁	kPhonetic	780*
 U+8EC6 軆	kPhonetic	771*
 U+8EC7 軇	kPhonetic	1149*
 U+8ECA 車	kPhonetic	96 670
-U+8ECB 軋	kPhonetic	44 552A 654
+U+8ECB 軋	kPhonetic	44 552A 654 1634*
 U+8ECC 軌	kPhonetic	587 713
 U+8ECD 軍	kPhonetic	723
 U+8ECF 軏	kPhonetic	963
