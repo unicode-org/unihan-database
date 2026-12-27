@@ -3024,8 +3024,11 @@ U+4E72 乲	kPhonetic	160*
 U+4E73 乳	kPhonetic	1634A
 U+4E74 乴	kPhonetic	207*
 U+4E76 乶	kPhonetic	386*
+U+4E79 乹	kPhonetic	654*
 U+4E7B 乻	kPhonetic	1601*
 U+4E7E 乾	kPhonetic	654
+U+4E80 亀	kPhonetic	709
+U+4E81 亁	kPhonetic	654*
 U+4E82 亂	kPhonetic	834
 U+4E83 亃	kPhonetic	852*
 U+4E85 亅	kPhonetic	666
