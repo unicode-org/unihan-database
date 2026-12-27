@@ -3036,7 +3036,7 @@ U+4E76 乶	kPhonetic	386*
 U+4E79 乹	kPhonetic	654*
 U+4E7B 乻	kPhonetic	1601*
 U+4E7E 乾	kPhonetic	654
-U+4E80 亀	kPhonetic	709
+U+4E80 亀	kPhonetic	709*
 U+4E81 亁	kPhonetic	654*
 U+4E82 亂	kPhonetic	834
 U+4E83 亃	kPhonetic	852*
@@ -27958,6 +27958,7 @@ U+2CE89 𬺉	kPhonetic	16*
 U+2CE8B 𬺋	kPhonetic	333*
 U+2CE8D 𬺍	kPhonetic	419*
 U+2CE9A 𬺚	kPhonetic	203*
+U+2CE9E 𬺞	kPhonetic	709
 U+2CEA1 𬺡	kPhonetic	1437*
 U+2CEE1 𬻡	kPhonetic	763*
 U+2CF05 𬼅	kPhonetic	938*
