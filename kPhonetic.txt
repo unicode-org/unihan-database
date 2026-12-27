@@ -224,6 +224,7 @@ U+3662 㙢	kPhonetic	928*
 U+3667 㙧	kPhonetic	779B*
 U+3668 㙨	kPhonetic	598*
 U+3669 㙩	kPhonetic	817*
+U+366F 㙯	kPhonetic	962A*
 U+3670 㙰	kPhonetic	538*
 U+3672 㙲	kPhonetic	1652
 U+3673 㙳	kPhonetic	652*
@@ -2129,6 +2130,7 @@ U+477F 䝿	kPhonetic	1609*
 U+4782 䞂	kPhonetic	1631*
 U+4783 䞃	kPhonetic	142*
 U+4786 䞆	kPhonetic	1227*
+U+4787 䞇	kPhonetic	962*
 U+478D 䞍	kPhonetic	203*
 U+478E 䞎	kPhonetic	119*
 U+4791 䞑	kPhonetic	684*
@@ -8535,6 +8537,7 @@ U+69F2 槲	kPhonetic	522
 U+69F3 槳	kPhonetic	112
 U+69F5 槵	kPhonetic	1421*
 U+69F7 槷	kPhonetic	962
+U+69F8 槸	kPhonetic	962*
 U+69F9 槹	kPhonetic	639
 U+69FA 槺	kPhonetic	504*
 U+69FB 槻	kPhonetic	718
@@ -14566,6 +14569,7 @@ U+8935 褵	kPhonetic	786
 U+8936 褶	kPhonetic	39
 U+8937 褷	kPhonetic	1099*
 U+8938 褸	kPhonetic	780
+U+8939 褹	kPhonetic	962*
 U+893B 褻	kPhonetic	962
 U+893D 褽	kPhonetic	1429
 U+893F 褿	kPhonetic	231*
@@ -19358,6 +19362,7 @@ U+20A83 𠪃	kPhonetic	889*
 U+20A85 𠪅	kPhonetic	534*
 U+20A87 𠪇	kPhonetic	1143*
 U+20A90 𠪐	kPhonetic	782*
+U+20A91 𠪑	kPhonetic	962*
 U+20A99 𠪙	kPhonetic	1553
 U+20A9A 𠪚	kPhonetic	651* 651A*
 U+20AA3 𠪣	kPhonetic	1105*
@@ -19755,6 +19760,7 @@ U+2181C 𡠜	kPhonetic	921
 U+2181F 𡠟	kPhonetic	1265*
 U+21820 𡠠	kPhonetic	1382*
 U+21823 𡠣	kPhonetic	599B*
+U+21826 𡠦	kPhonetic	962*
 U+2182A 𡠪	kPhonetic	928*
 U+21833 𡠳	kPhonetic	1012*
 U+21834 𡠴	kPhonetic	326*
@@ -20158,6 +20164,7 @@ U+2210E 𢄎	kPhonetic	1081*
 U+22113 𢄓	kPhonetic	1459*
 U+22119 𢄙	kPhonetic	1628*
 U+22121 𢄡	kPhonetic	787*
+U+22122 𢄢	kPhonetic	962*
 U+22123 𢄣	kPhonetic	1438*
 U+22124 𢄤	kPhonetic	21*
 U+2212D 𢄭	kPhonetic	39*
@@ -20496,6 +20503,7 @@ U+227E8 𢟨	kPhonetic	924*
 U+227E9 𢟩	kPhonetic	1438*
 U+227EA 𢟪	kPhonetic	599B*
 U+227EE 𢟮	kPhonetic	928*
+U+227EF 𢟯	kPhonetic	962*
 U+227F0 𢟰	kPhonetic	960*
 U+227F3 𢟳	kPhonetic	1278*
 U+227FC 𢟼	kPhonetic	934*
@@ -20649,6 +20657,7 @@ U+22CC2 𢳂	kPhonetic	1026*
 U+22CC4 𢳄	kPhonetic	1247*
 U+22CC6 𢳆	kPhonetic	966*
 U+22CC8 𢳈	kPhonetic	306*
+U+22CCA 𢳊	kPhonetic	962*
 U+22CE0 𢳠	kPhonetic	924*
 U+22D15 𢴕	kPhonetic	978*
 U+22D1F 𢴟	kPhonetic	67*
@@ -20704,6 +20713,7 @@ U+22ED1 𢻑	kPhonetic	1568*
 U+22ED2 𢻒	kPhonetic	1167*
 U+22ED6 𢻖	kPhonetic	1183*
 U+22ED7 𢻗	kPhonetic	41*
+U+22EDD 𢻝	kPhonetic	962*
 U+22EE2 𢻢	kPhonetic	817*
 U+22EE5 𢻥	kPhonetic	230*
 U+22EE7 𢻧	kPhonetic	1264*
@@ -20789,6 +20799,7 @@ U+2304F 𣁏	kPhonetic	1610*
 U+2305A 𣁚	kPhonetic	165*
 U+2305B 𣁛	kPhonetic	787*
 U+2305C 𣁜	kPhonetic	867*
+U+2305E 𣁞	kPhonetic	962*
 U+2305F 𣁟	kPhonetic	787*
 U+23062 𣁢	kPhonetic	1013*
 U+23063 𣁣	kPhonetic	852*
@@ -21268,6 +21279,7 @@ U+23BE9 𣯩	kPhonetic	928*
 U+23BEA 𣯪	kPhonetic	1099*
 U+23BEB 𣯫	kPhonetic	780*
 U+23BEC 𣯬	kPhonetic	924*
+U+23BED 𣯭	kPhonetic	962*
 U+23BEE 𣯮	kPhonetic	39*
 U+23BEF 𣯯	kPhonetic	293*
 U+23BF2 𣯲	kPhonetic	680*
@@ -21472,6 +21484,7 @@ U+24362 𤍢	kPhonetic	1127*
 U+24364 𤍤	kPhonetic	110*
 U+2436A 𤍪	kPhonetic	747*
 U+24375 𤍵	kPhonetic	112*
+U+2437D 𤍽	kPhonetic	962*
 U+24385 𤎅	kPhonetic	966*
 U+2438C 𤎌	kPhonetic	1382*
 U+243A8 𤎨	kPhonetic	1013*
@@ -21890,6 +21903,7 @@ U+24B74 𤭴	kPhonetic	1590*
 U+24B77 𤭷	kPhonetic	1611*
 U+24B80 𤮀	kPhonetic	132
 U+24B82 𤮂	kPhonetic	1381*
+U+24B85 𤮅	kPhonetic	962*
 U+24B86 𤮆	kPhonetic	515*
 U+24B95 𤮕	kPhonetic	1013*
 U+24BA6 𤮦	kPhonetic	1293*
@@ -22540,6 +22554,7 @@ U+25862 𥡢	kPhonetic	1278*
 U+25863 𥡣	kPhonetic	574*
 U+25865 𥡥	kPhonetic	326*
 U+25866 𥡦	kPhonetic	1326*
+U+25869 𥡩	kPhonetic	962*
 U+2586C 𥡬	kPhonetic	329*
 U+2586D 𥡭	kPhonetic	1425*
 U+2586F 𥡯	kPhonetic	16*
@@ -22903,6 +22918,7 @@ U+260F8 𦃸	kPhonetic	580*
 U+260F9 𦃹	kPhonetic	254*
 U+260FD 𦃽	kPhonetic	1653*
 U+26102 𦄂	kPhonetic	1287*
+U+2610C 𦄌	kPhonetic	962*
 U+2610D 𦄍	kPhonetic	1233*
 U+26111 𦄑	kPhonetic	1438*
 U+26127 𦄧	kPhonetic	231*
@@ -23163,6 +23179,7 @@ U+265D0 𦗐	kPhonetic	960*
 U+265D1 𦗑	kPhonetic	1326*
 U+265D2 𦗒	kPhonetic	747*
 U+265D7 𦗗	kPhonetic	39*
+U+265D9 𦗙	kPhonetic	962*
 U+265DA 𦗚	kPhonetic	21*
 U+265DC 𦗜	kPhonetic	329*
 U+265DD 𦗝	kPhonetic	21*
@@ -23674,6 +23691,7 @@ U+2740D 𧐍	kPhonetic	323*
 U+27410 𧐐	kPhonetic	16*
 U+27413 𧐓	kPhonetic	1521*
 U+27414 𧐔	kPhonetic	39*
+U+27428 𧐨	kPhonetic	962*
 U+2742E 𧐮	kPhonetic	21*
 U+27431 𧐱	kPhonetic	329*
 U+27441 𧑁	kPhonetic	23*
@@ -23806,6 +23824,7 @@ U+27722 𧜢	kPhonetic	326*
 U+27727 𧜧	kPhonetic	323*
 U+2772D 𧜭	kPhonetic	1265*
 U+27733 𧜳	kPhonetic	599B*
+U+2773C 𧜼	kPhonetic	962*
 U+2773D 𧜽	kPhonetic	1247*
 U+27743 𧝃	kPhonetic	1450*
 U+27746 𧝆	kPhonetic	25*
@@ -24346,6 +24365,7 @@ U+28117 𨄗	kPhonetic	504*
 U+2811A 𨄚	kPhonetic	112*
 U+2811C 𨄜	kPhonetic	780*
 U+28126 𨄦	kPhonetic	329*
+U+28127 𨄧	kPhonetic	962*
 U+28128 𨄨	kPhonetic	966*
 U+2812E 𨄮	kPhonetic	1278*
 U+28130 𨄰	kPhonetic	111*
@@ -24476,6 +24496,7 @@ U+28380 𨎀	kPhonetic	639*
 U+2838B 𨎋	kPhonetic	1382*
 U+2838D 𨎍	kPhonetic	504*
 U+2838E 𨎎	kPhonetic	747*
+U+28390 𨎐	kPhonetic	962*
 U+28396 𨎖	kPhonetic	1382*
 U+2839D 𨎝	kPhonetic	231*
 U+2839E 𨎞	kPhonetic	966*
@@ -24811,6 +24832,7 @@ U+28AB7 𨪷	kPhonetic	735*
 U+28AB9 𨪹	kPhonetic	1199*
 U+28AC8 𨫈	kPhonetic	236A*
 U+28ACB 𨫋	kPhonetic	692*
+U+28AD4 𨫔	kPhonetic	962*
 U+28AE5 𨫥	kPhonetic	112*
 U+28AE7 𨫧	kPhonetic	39*
 U+28AEB 𨫫	kPhonetic	628*
@@ -25991,6 +26013,7 @@ U+29EB7 𩺷	kPhonetic	1026*
 U+29EB8 𩺸	kPhonetic	787*
 U+29EBA 𩺺	kPhonetic	599B*
 U+29EBB 𩺻	kPhonetic	645*
+U+29EC9 𩻉	kPhonetic	962*
 U+29ED8 𩻘	kPhonetic	422*
 U+29EDA 𩻚	kPhonetic	914*
 U+29EDB 𩻛	kPhonetic	25*
@@ -26610,6 +26633,7 @@ U+2A9C9 𪧉	kPhonetic	65*
 U+2A9D1 𪧑	kPhonetic	501*
 U+2A9D8 𪧘	kPhonetic	780*
 U+2A9DC 𪧜	kPhonetic	966*
+U+2A9E2 𪧢	kPhonetic	962*
 U+2A9FA 𪧺	kPhonetic	1183*
 U+2A9FF 𪧿	kPhonetic	986*
 U+2AA00 𪨀	kPhonetic	334*
@@ -27261,6 +27285,7 @@ U+2BB83 𫮃	kPhonetic	1294*
 U+2BB85 𫮅	kPhonetic	23*
 U+2BB88 𫮈	kPhonetic	787A*
 U+2BB93 𫮓	kPhonetic	1416A*
+U+2BB9B 𫮛	kPhonetic	962*
 U+2BBCB 𫯋	kPhonetic	927*
 U+2BBCE 𫯎	kPhonetic	927*
 U+2BBD1 𫯑	kPhonetic	1123*
@@ -27560,6 +27585,7 @@ U+2C4EF 𬓯	kPhonetic	160*
 U+2C4F1 𬓱	kPhonetic	1020*
 U+2C4F2 𬓲	kPhonetic	198*
 U+2C4F8 𬓸	kPhonetic	1529*
+U+2C4FA 𬓺	kPhonetic	962*
 U+2C509 𬔉	kPhonetic	840*
 U+2C50E 𬔎	kPhonetic	254*
 U+2C510 𬔐	kPhonetic	574*
@@ -27914,6 +27940,7 @@ U+2CDCB 𬷋	kPhonetic	267*
 U+2CDCC 𬷌	kPhonetic	267*
 U+2CDDD 𬷝	kPhonetic	987*
 U+2CDE1 𬷡	kPhonetic	760*
+U+2CDEE 𬷮	kPhonetic	962*
 U+2CDF4 𬷴	kPhonetic	1611A*
 U+2CDFF 𬷿	kPhonetic	329*
 U+2CE05 𬸅	kPhonetic	234*
