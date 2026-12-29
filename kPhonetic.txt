@@ -10878,7 +10878,7 @@ U+760D 瘍	kPhonetic	1529
 U+760E 瘎	kPhonetic	1123*
 U+760F 瘏	kPhonetic	94
 U+7610 瘐	kPhonetic	1609
-U+7611 瘑	kPhonetic	1409A*
+U+7611 瘑	kPhonetic	700*
 U+7612 瘒	kPhonetic	723*
 U+7613 瘓	kPhonetic	1469
 U+7614 瘔	kPhonetic	385*
@@ -20510,7 +20510,7 @@ U+22753 𢝓	kPhonetic	280*
 U+22754 𢝔	kPhonetic	57*
 U+22756 𢝖	kPhonetic	1123*
 U+22777 𢝷	kPhonetic	537*
-U+22778 𢝸	kPhonetic	1409A*
+U+22778 𢝸	kPhonetic	700*
 U+2277D 𢝽	kPhonetic	917*
 U+22793 𢞓	kPhonetic	782*
 U+22794 𢞔	kPhonetic	1524*
