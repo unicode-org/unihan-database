@@ -4155,7 +4155,7 @@ U+53B3 厳	kPhonetic	1566*
 U+53B4 厴	kPhonetic	1565A
 U+53B5 厵	kPhonetic	1629*
 U+53B6 厶	kPhonetic	444 445 686 886 1172
-U+53B7 厷	kPhonetic	529A 686 733
+U+53B7 厷	kPhonetic	686 733
 U+53B9 厹	kPhonetic	587
 U+53BB 去	kPhonetic	519
 U+53BC 厼	kPhonetic	1518
@@ -7429,7 +7429,7 @@ U+641E 搞	kPhonetic	637
 U+6420 搠	kPhonetic	1231
 U+6421 搡	kPhonetic	1232
 U+6422 搢	kPhonetic	311
-U+6423 搣	kPhonetic	514A*
+U+6423 搣	kPhonetic	907*
 U+6424 搤	kPhonetic	1555
 U+6425 搥	kPhonetic	286
 U+6426 搦	kPhonetic	1524
@@ -9850,7 +9850,7 @@ U+70CD 烍	kPhonetic	1199*
 U+70CF 烏	kPhonetic	982 1459
 U+70D2 烒	kPhonetic	1193*
 U+70D4 烔	kPhonetic	1407*
-U+70D5 烕	kPhonetic	514A 907 1279
+U+70D5 烕	kPhonetic	907 1279
 U+70D6 烖	kPhonetic	238 239*
 U+70D8 烘	kPhonetic	693
 U+70D9 烙	kPhonetic	646
